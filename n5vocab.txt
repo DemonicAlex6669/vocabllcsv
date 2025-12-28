@@ -1,0 +1,2212 @@
+ #   ごい  Vocabulary         Type                       Meaning
+           abiru
+1   浴びる            Verb, Ichidan verb,  to bathe, to shower
+           あびる     Transitive verb
+
+           abunai
+2   危ない            Adjective, い        dangerous
+           あぶない   -adjective
+
+3   あっち acchi      Pronoun              over there
+
+4   あちら achira     Pronoun              there
+
+           ageru
+5   上げる            Verb, Ichidan verb,  to raise; to elevate; to give
+           あげる     Transitive verb
+
+           aka
+6   赤                Noun                 red; crimson; scarlet​
+           あか
+
+           akai
+7   赤い              Adjective, い        red; crimson; scarlet​
+           あかい     -adjective
+
+           akarui
+8   明るい            Adjective, い        bright; light
+           あかるい   -adjective
+
+           akeru
+9   開ける            Verb, Ichidan verb,  to open (a door, etc.); to unwrap
+           あける     Transitive verb      (e.g. parcel, package); to unlock
+
+           aki
+10  秋                Noun                 autumn; fall
+           あき
+
+           aku
+11  開く              Verb, Godan verb,    to open (e.g. doors, business, etc)
+           あく       Intransitive verb
+
+           amai
+12  甘い              Adjective, い        sweet; sweet-tasting; sugary; naive;
+           あまい     -adjective           indulgent
+
+           ame
+13  雨                Noun                 rain
+           あめ
+
+           ame
+14  飴                Noun                 candy
+           あめ
+
+15  あなた anata      Pronoun              you
+
+           ane
+16  姉                Noun                 older sister; elder sister​
+           あね
+
+           ani
+17  兄                Noun                 elder brother; older brother​
+           あに
+
+18  あの   ano        Pre-noun adjectival   that
+
+           ao
+19  青                Noun                 blue; azure
+           あお
+
+           aoi
+20  青い              Adjective, い        blue; azure
+           あおい     -adjective
+
+21  アパー apaato     Noun, Katakana       apartment
+    ト
+           arau
+22  洗う              Verb, Godan verb,    to wash
+           あらう     Transitive verb
+
+23  あれ   are        Pronoun              that
+
+24  ある   aru        Verb, Godan verb,    to be, to have
+                      Intransitive verb
+           aruku
+25  歩く              Verb, Godan verb,    to walk
+           あるく     Intransitive verb
+
+           asa
+26  朝                Noun                 morning
+           あさ
+
+           asagohan
+27  朝ご飯            Noun                 breakfast
+           あさごはん
+
+           asatte
+28  明後日            Noun                 day after tomorrow
+           あさって
+
+           ashi
+29  足                Noun                 foot; leg; paw; arm
+           あし
+
+
+           ashita
+30  明日              Noun, Temporal noun   tomorrow
+           あした
+
+           asobu
+31  遊ぶ              Verb, Godan verb,    to play; to enjoy oneself
+           あそぶ     Intransitive verb
+
+32  あそこ asoko      Pronoun              over there
+
+           atama
+33  頭                Noun                 head
+           あたま
+
+           atarashii
+34  新しい            Adjective, い        new; novel; fresh; recent; latest
+           あたらしい -adjective
+
+           atatakai
+35  暖かい            Adjective, い        warm
+           あたたかい -adjective
+
+           ato
+36  後                Noun                 behind; after; remainder; left; also
+           あと
+
+           atsui
+37  暑い              Adjective, い        hot; sultry
+           あつい     -adjective
+
+           atsui
+38  厚い              Adjective, い        thick
+           あつい     -adjective
+
+           atsui
+39  熱い              Adjective, い        hot
+           あつい     -adjective
+
+           au
+40  会う              Verb, Godan verb,    to meet; to encounter; to see
+           あう       Intransitive verb
+
+           bangohan
+41  晩ご飯            Noun                 dinner; evening meal
+           ばんごはん
+
+           bangou
+42  番号              Noun                 number
+           ばんごう
+
+43  バス   basu       Noun, Katakana       bus
+
+44  バター bataa      Noun, Katakana       butter​
+
+45  ベッド beddo      Noun, Katakana       bed
+
+           benkyou
+46  勉強              Noun, Suru verb      to study
+           べんきょう
+
+           benri
+47  便利              な-adjective         convenient; handy; useful
+           べんり
+
+48  ボール boorupen   Noun, Katakana       ball-point pen
+    ペン
+49  ボタン botan      Noun, Katakana       button
+
+           boushi
+50  帽子              Noun                 hat; cap
+           ぼうし
+
+           bunshou
+51  文章              Noun                 sentence
+           ぶんしょう
+
+           butaniku
+52  豚肉              Noun                 pork
+           ぶたにく
+
+           byouin
+53  病院              Noun                 hospital
+           びょういん
+
+           byouki
+54  病気              Noun                 illness; disease; sickness
+           びょうき
+
+           chairo
+55  茶色              Noun                 brown
+           ちゃいろ
+
+           chawan
+56  茶碗              Noun                 rice bowl; tea cup; teacup
+           ちゃわん
+
+           chichi
+57  父                Noun                 father
+           ちち
+
+           chigau
+58  違う              Verb, Godan verb,    to differ
+           ちがう     Intransitive verb
+
+           chiisai
+59  小さい            Adjective, い        small; little; tiny
+           ちいさい   -adjective
+
+           chiisana
+60  小さな            Pre-noun adjectival   small; little; tiny​
+           ちいさな
+
+           chikai
+61  近い              い-adjective         near; close
+           ちかい
+
+           chikatetsu
+62  地下鉄            Noun                 subway; underground train
+           ちかてつ
+
+           chizu
+63  地図              Noun                 map
+           ちず
+
+64  ちょっ chotto     Adverb               a little
+    と
+           choudo
+65  丁度              Adverb               exactly
+           ちょうど
+
+           daidokoro
+66  台所              Noun                 kitchen
+           だいどころ
+
+           daigaku
+67  大学              Noun                 university; college
+           だいがく
+
+           daijoubu
+                      Adjective, な
+68  大丈夫 だいじょう -adjective, Adverb   OK; okay; alright; problem free
+           ぶ
+
+           daisuki
+69  大好き            Adjective, な        love; like; like very much
+           だいすき   -adjective
+
+70  だんだ dandan     Adverb               gradually
+    ん
+           dare
+71  誰                Pronoun              who
+           だれ
+
+           dareka
+72  誰か              Pronoun              someone; somebody
+           だれか
+
+           dasu
+73  出す              Verb, Godan verb,    to take out; to get out; to put out;
+           だす       Transitive verb      to reveal
+
+           deguchi
+74  出口              Noun                 exit; gateway; way out
+           でぐち
+
+           dekakeru
+75  出かけ            Verb, Ichidan verb,   to go out; to leave; to depart
+    る     でかける   Intransitive verb
+
+           denki
+76  電気              Noun                 electricity
+           でんき
+
+           densha
+77  電車              Noun                 train; electric train
+           でんしゃ
+
+           denwa
+78  電話              Noun, Verb, Suru     telephone (call / device)l; phone
+           でんわ     verb                 call
+
+79  デパー depaato    Noun, Katakana       department store
+    ト
+           deru
+80  出る              Verb, Ichidan verb,   to leave; to exit; to appear; to go
+           でる       Intransitive verb    out
+
+81  ドア   doa        Noun, Katakana       door
+
+82  どっち docchi     Pronoun              which; which one
+
+83  どちら dochira    Pronoun              which of two
+
+84  どこ   doko       Pronoun              where; what place​
+
+85  どなた donata     Noun                 who
+
+86  どの   dono       Pre-noun adjectival   which
+
+87  どれ   dore       Pronoun              which (of three or more)​
+
+88  どう   dou        Adverb               how; in what way; how about​
+
+           doubutsu
+89  動物              Noun                 animal
+           どうぶつ
+
+90  どうも doumo      Adverb               thank you; thanks
+
+91  どうぞ douzo      Adverb               please
+
+           doyoubi
+92  土曜日            Noun                 Saturday
+           どようび
+
+           e
+93  絵                Noun                 picture
+           え
+
+94  ええ   ee         Noun                 yes; that is correct; right
+
+           eiga
+95  映画              Noun                 movie; film
+           えいが
+
+           eigakan
+96  映画館            Noun                 movie theater; cinema
+           えいがかん
+
+           eigo
+97  英語              Noun                 English language
+           えいご
+
+           eki
+98  駅                Noun                 station
+           えき
+
+           enpitsu
+99  鉛筆              Noun                 pencil
+           えんぴつ
+
+100 エレベ erebeetaa  Noun, Katakana       elevator
+    ーター
+ #  ごい Vocabulary         Type                         Meaning
+101 フィ firumu     Noun, Katakana        film
+    ルム
+102 フォ fooku      Noun, Katakana        fork
+    ーク
+         fuku
+103 服              Noun                  clothes
+         ふく
+
+         fuku
+104 吹く            Verb, Godan verb,     to blow (of the wind)
+         ふく       Intransitive verb
+
+         furu
+105 降る            Verb, Godan verb,     to fall
+         ふる       Intransitive verb
+
+         furui
+106 古い            い-adjective          old (not used for people)
+         ふるい
+
+         futari
+107 二人            Noun                  two people; pair; couple
+         ふたり
+
+         futatsu
+108 二つ            Noun, Numeric         two; 2
+         ふたつ
+
+         futoi
+109 太い            Adjective, い         fat; thick
+         ふとい     -adjective
+
+         futsuka
+110 二日            Noun                  the second day of the month / 2 days
+         ふつか
+
+         fuutou
+111 封筒            Noun                  envelope
+         ふうとう
+
+         fuyu
+112 冬              Noun                  winter
+         ふゆ
+
+         gaikoku
+113 外国            Noun                  foreign country
+         がいこく
+
+         gaikokujin
+    外国                                  foreigner; foreign citizen; foreign
+114 人   がいこくじ Noun                  national; alien; non-Japanese
+         ん
+
+         gakkou
+115 学校            Noun                  school
+         がっこう
+
+         gakusei
+116 学生            Noun                  student
+         がくせい
+
+         genkan
+117 玄関            Noun                  entrance
+         げんかん
+
+         genki
+118 元気            Noun, Adjective, な   lively; full of spirit; energetic;
+         げんき     -adjective            healthy
+
+         getsuyoubi
+119 月曜            Noun                  Monday
+    日   げつようび
+
+
+         ginkou
+120 銀行            Noun                  bank
+         ぎんこう
+
+121 ギタ gitaa      Noun, Katakana        guitar
+    ー
+         go
+122 五              Noun, Numeric         five; 5
+         ご
+
+         gogo
+123 午後            Noun                  afternoon; p.m.
+         ごご
+
+         gohan
+124 ご飯            Noun                  cooked rice, meal
+         ごはん
+
+         gozen
+125 午前            Noun                  morning; a.m.
+         ごぜん
+
+126 グラ guramu     Noun, Katakana        gram
+    ム
+         gyuuniku
+127 牛肉            Noun                  beef
+         ぎゅうにく
+
+         gyuunyuu
+
+128 牛乳 ぎゅうにゅ Noun                  (cow's) milk
+         う
+
+         ha
+129 歯              Noun                  tooth
+         は
+
+         hachi
+130 八              Noun, Numeric         eight: 8
+         はち
+
+         hagaki
+131 葉書            Noun                  postcard
+         はがき
+
+         haha
+132 母              Noun                  mother
+         はは
+
+133 はい hai        Noun                  yes; that is correct​
+
+         hairu
+134 入る            Verb, Godan verb,     to enter; to go into
+         はいる     Intransitive verb
+
+         haizara
+135 灰皿            Noun                  ashtray
+         はいざら
+
+         hajimaru
+136 始ま            Verb, Godan verb,     to begin
+    る   はじまる   Intransitive verb
+
+         hajimete
+137 初め            Adverb                for the first time
+    て   はじめて
+
+         hako
+138 箱              Noun                  box; crate
+         はこ
+
+         haku
+139 履く            Verb, Godan verb,     to wear, to put on trousers
+         はく       Transitive verb
+
+         han
+140 半              Noun                  half; semi-; half-past
+         はん
+
+         hana
+141 花              Noun                  flower
+         はな
+
+         hana
+142 鼻              Noun                  nose
+         はな
+
+         hanashi
+143 話              Noun                  talk; speech; chat; conversation​
+         はなし
+
+         hanasu
+144 話す            Verb, Godan verb,     to speak; to talk; to converse
+         はなす     Transitive verb
+
+         hanbun
+145 半分            Noun                  half
+         はんぶん
+
+146 ハン hankachi   Noun, Katakana        handkerchief​
+    カチ
+         hare
+147 晴れ            Noun                  clear weather
+         はれ
+
+         hareru
+148 晴れ            Verb, Ichidan verb,   to be sunny
+    る   はれる     Intransitive verb
+
+         haru
+149 春              Noun                  spring; springtime
+         はる
+
+         haru
+150 貼る            Verb, Godan verb,     to stick; to paste
+         はる       Transitive verb
+
+         hashi
+151 箸              Noun                  chopsticks
+         はし
+
+         hashi
+152 橋              Noun                  bridge
+         はし
+
+         hashiru
+153 走る            Verb, Godan verb,     to run
+         はしる     Intransitive verb
+
+         hatachi
+154 二十            Noun                  20 years old; twenty years old
+    歳   はたち
+
+         hataraku
+155 働く            Verb, Godan verb,     to work
+         はたらく   Intransitive verb
+
+         hatsuka
+156 二十            Noun                  twentieth day of the month / 20 days
+    日   はつか
+
+         hayai
+157 速い            Adjective, い         fast; quick; hasty; brisk
+         はやい     -adjective
+
+         hayai
+158 早い            Adjective, い         fast; early
+         はやい     -adjective
+
+         hen
+159 辺              Noun                  area
+         へん
+
+         heta
+160 下手            Noun, Adjective, な   unskillful; poor; awkward​
+         へた       -adjective
+
+         heya
+161 部屋            Noun                  room
+         へや
+
+         hidari
+162 左              Noun                  left; left hand side
+         ひだり
+
+         higashi
+163 東              Noun                  east
+         ひがし
+
+         hikouki
+164 飛行            Noun                  airplane; aircraft
+    機   ひこうき
+
+         hiku
+165 引く            Verb, Godan verb,     to pull
+         ひく       Transitive verb
+
+         hiku
+166 弾く            Verb, Godan verb,     to play
+         ひく       Transitive verb
+
+         hikui
+167 低い            い-adjective          short,low
+         ひくい
+
+         hima
+168 暇              Noun, な-adjective    free time
+         ひま
+
+         hiroi
+169 広い            い-adjective          spacious; vast; wide
+         ひろい
+
+         hiru
+170 昼              Noun                  noon; midday; daytime; lunch
+         ひる
+
+         hirugohan
+171 昼ご            Noun                  lunch
+    飯   ひるごはん
+
+         hito
+172 人              Noun                  person; human
+         ひと
+
+         hitori
+173 一人            Noun, Adverb          one person​; alone; single
+         ひとり
+
+         hitotsu
+174 一つ            Noun, Numeric         one thing; only
+         ひとつ
+
+175 ほか hoka       Noun                  other (place, thing, person); the
+                                          rest
+         hon
+176 本              Noun                  book; volume; script
+         ほん
+
+         hondana
+177 本棚            Noun                  bookshelf; bookcase
+         ほんだな
+
+         hontou
+178 本当            Noun, Adjective, な   truth; reality; actuality; fact
+         ほんとう   -adjective
+
+         hoshii
+179 欲し            Adjective, い         want
+    い   ほしい     -adjective
+
+         hosoi
+180 細い            Adjective, い         thin; slender
+         ほそい     -adjective
+
+181 ホテ hoteru     Noun, Katakana        hotel
+    ル
+         hyaku
+182 百              Noun, Numeric         100; hundred
+         ひゃく
+
+         ichi
+183 一              Noun, Prefix, Suffix,  one; best; first; foremost; start
+         いち       Numeric
+
+         ichiban
+184 一番            Noun, Adverb          number one; first; 1st, first place​;
+         いちばん                         best; most​
+
+         ichinichi
+185 一日            Noun, Adverbial Noun   one day, all day
+         いちにち
+
+         ie
+186 家              Noun                  house, residence, family
+         いえ
+
+187 いか ikaga      Adverb                how; in what way; how about​
+    が
+         ike
+188 池              Noun                  pond
+         いけ
+
+         iku
+189 行く            Verb, Godan verb,     to go; to move
+         いく       Intransitive verb
+
+190 いく ikura      Noun, Adverb          how much?; how many?​
+    ら
+191 いく ikutsu     Adverb                how many?,how old?
+    つ
+         ima
+192 今              Noun, Adverbial Noun   now; the present time; soon
+         いま
+
+         imi
+193 意味            Noun                  meaning; significance; sense
+         いみ
+
+         imouto
+194 妹              Noun                  younger sister
+         いもうと
+
+         inu
+195 犬              Noun                  dog
+         いぬ
+
+         ireru
+196 入れ            Verb, Ichidan verb,   to put in; to let in; to take in; to
+    る   いれる     Transitive verb       bring in; to insert; to install
+
+         iriguchi
+197 入口            Noun                  entrance; entry; gate
+         いりぐち
+
+         iro
+198 色              Noun                  colour; color
+         いろ
+
+         iroiro
+199 色々            Noun, Adjective, な   various
+         いろいろ   -adjective, Adverb
+
+         iru        Verb, Godan verb,
+200 要る            Intransitive verb     to be needed
+         いる
+ #   ごい  Vocabulary             Type                        Meaning
+           iru
+201 居る              Verb, Ichidan verb,           to be, to have
+           いる       Intransitive verb
+
+           isha
+202 医者              Noun                          (medical) doctor; physician
+           いしゃ
+
+           isogashii
+203 忙しい            Adjective, い-adjective       busy
+           いそがしい
+
+           issho
+204 一緒              Noun                          together; at the same time;
+           いっしょ                                 same; identical
+
+           isu
+205 椅子              Noun                          chair
+           いす
+
+           itai
+206 痛い              Adjective, い-adjective       painful; sore​
+           いたい
+
+207 いつ   itsu       Pronoun                       when
+
+           itsuka
+208 五日              Noun                          the fifth day of the month
+           いつか                                   / 5 days
+
+           itsutsu
+209 五つ              Noun, Numeric                 five; 5
+           いつつ
+
+
+           iu
+210 言う              Verb, Godan verb              to say; to call
+           いう
+
+           iya
+211 嫌                Noun, Adjective, な-adjective  unpleasant
+           いや
+
+212 じゃあ jaa        Conjunction                   then; well; so; well then
+
+           jibiki
+213 字引              Noun                          dictionary
+           じびき
+
+           jibun
+214 自分              Pronoun                       myself; yourself; oneself;
+           じぶん                                   himself; herself; i; me
+
+           jidousha
+215 自動車            Noun                          automobile; motorcar; motor
+           じどうしゃ                               vehicle; car
+
+           jikan
+216 時間              Noun                          time; hour(s)
+           じかん
+
+           jisho
+217 辞書              Noun                          dictionary
+           じしょ
+
+           jitensha
+218 自転車            Noun                          bicycle
+           じてんしゃ
+
+           joubu
+219 丈夫              Adjective, な-adjective       strong, durable
+           じょうぶ
+
+           jouzu
+220 上手              Noun, Adjective, な-adjective  skillful; skilled;
+           じょうず                                 proficient; good (at)
+
+           jugyou
+221 授業              Noun, Suru verb               lesson; class work
+           じゅぎょう
+
+           juu
+222 十                Noun, Numeric                 ten; 10
+           じゅう
+
+223 かばん kaban      Noun                          bag; basket​
+
+           kabin
+224 花瓶              Noun                          a vase
+           かびん
+
+           kado
+225 角                Noun                          a corner; angle​
+           かど
+
+           kaeru
+226 帰る              Verb, Godan verb,             to go back​
+           かえる     Intransitive verb
+
+           kaesu
+227 返す              Verb, Godan verb, Transitive   to return something
+           かえす     verb
+
+           kagi
+228 鍵                Noun                          key
+           かぎ
+
+           kaidan
+229 階段              Noun                          stairs; stairway; staircase
+           かいだん
+
+           kaimono
+230 買い物            Noun                          shopping; purchased goods
+           かいもの
+
+           kaisha
+231 会社              Noun                          company; corporation
+           かいしゃ
+
+           kakaru
+232 掛かる            Verb, Godan verb,             to take (a resource, e.g.
+           かかる     Intransitive verb             time or money)
+
+           kakeru
+233 掛ける            Verb, Ichidan verb,           to hang up; to make (a
+           かける     Transitive verb               call)​;
+
+           kaku
+234 書く              Verb, Godan verb, Transitive   to write; to compose; to
+           かく       verb                          pen; to draw
+
+235 カメラ kamera     Noun, Katakana                camera
+
+           kami
+236 紙                Noun                          paper
+           かみ
+
+           kanji
+237 漢字              Noun                          kanji
+           かんじ
+
+238 カップ kappu      Noun, Katakana                cup
+
+           karada
+239 体                Noun                          body
+           からだ
+
+           karai
+240 辛い              い-adjective                  spicy
+           からい
+
+241 カレー karee      Noun, Katakana                curry
+
+242 カレン karendaa   Noun, Katakana                calendar
+    ダー
+           kariru
+243 借りる            Verb, Ichidan verb,           to borrow
+           かりる     Transitive verb
+
+           karui
+244 軽い              Adjective, い-adjective       light
+           かるい
+
+           kasa
+245 傘                Noun                          umbrella
+           かさ
+
+           kasu
+246 貸す              Verb, Godan verb, Transitive   to lend; to loan
+           かす       verb
+
+           kata
+247 方                Noun                          way of doing something
+           かた
+
+           katei
+248 家庭              Noun                          household
+           かてい
+
+           kau
+249 買う              Verb, Godan verb, Transitive   to buy; to purchase
+           かう       verb
+
+           kawa
+250 川                Noun, Suffix                  river; stream​
+           かわ
+
+           kawaii
+251 可愛い            Adjective, い-adjective       cute
+           かわいい
+
+           kayoubi
+252 火曜日            Noun                          Tuesday
+           かようび
+
+           kaze
+253 風                Noun                          wind
+           かぜ
+
+           kaze
+254 風邪              Noun                          a cold
+           かぜ
+
+           kazoku
+255 家族              Noun                          family; members of a family
+           かぞく
+
+           keikan
+256 警官              Noun                          policeman; police officer
+           けいかん
+
+           kekkon
+257 結婚              Noun, Suru verb               marriage
+           けっこん
+
+           kekkou     Noun, Adverbial Noun,
+258 結構              Adjective, な-adjective,      splendid, enough
+           けっこう   Adverb
+
+           kesa
+259 今朝              Noun, Temporal noun           this morning
+           けさ
+
+           kesu
+260 消す              Verb, Godan verb, Transitive   to erase, to turn off power
+           けす       verb
+
+           ki
+261 木                Noun                          tree; shrub; bush; wood;
+           き                                       timber
+
+           kieru
+262 消える            Verb, Ichidan verb,           to disappear
+           きえる     Intransitive verb
+
+           kiiroi
+263 黄色い            Adjective, い-adjective       yellow
+           きいろい
+
+           kiku
+264 聞く              Verb, Godan verb, Transitive   to hear; to listen (to
+           きく       verb                          music); to ask; to learn of
+
+           kinou
+265 昨日              Noun                          yesterday
+           きのう
+
+           kinyoubi
+266 金曜日            Noun                          Friday
+           きんようび
+
+           kippu
+267 切符              Noun                          ticket
+           きっぷ
+
+           kirai
+268 嫌い              Noun, Adjective, な-adjective  hate
+           きらい
+
+           kirei
+269 綺麗              Adjective, な-adjective       pretty; lovely; beautiful
+           きれい
+
+    キログ kiro
+270 ラム   guramu     Noun, Katakana                kilogram
+
+    キロメ kiro
+271 ートル meetoru    Noun, Katakana                kilometer
+
+           kiru
+272 切る              Verb, Godan verb, Transitive   to cut
+           きる       verb
+
+           kiru
+273 着る              Verb, Ichidan verb,           to wear
+           きる       Transitive verb
+
+           kissaten
+274 喫茶店            Noun                          coffee shop; tearoom; cafe
+           きっさてん
+
+           kita
+275 北                Noun                          north
+           きた
+
+           kitanai
+276 汚い              Adjective, い-adjective       dirty
+           きたない
+
+           kitte
+277 切手              Noun                          stamp (postage)
+           きって
+
+278 こっち kocchi     Noun                          this person or way
+
+279 こちら kochira    Noun                          this way; this direction​
+
+           kodomo
+280 子供              Noun                          child
+           こども
+
+           koe
+281 声                Noun                          voice
+           こえ
+
+282 ここ   koko       Pronoun                       here; this place
+
+           kokonoka
+283 九日              Noun                          ninth day of the month / 9
+           ここのか                                 days
+
+           kokonotsu
+284 九つ              Noun, Numeric                 nine; 9
+           ここのつ
+
+           komaru
+285 困る              Verb, Godan verb,             to be troubled
+           こまる     Intransitive verb
+
+           konban
+286 今晩              Noun                          tonight; this evening
+           こんばん
+
+           kongetsu
+287 今月              Noun                          this month
+           こんげつ
+
+288 こんな konna      Pre-noun adjectival           such; like this​
+
+289 この   kono       Pre-noun adjectival           this​
+
+           konshuu
+290 今週              Noun                          this week
+           こんしゅう
+
+291 コーヒ koohii     Noun, Katakana                Coffee
+    ー
+292 コート kooto      Noun, Katakana                coat
+
+293 コピー kopii      Noun, Suru verb, Katakana     copy; photocopy
+
+294 コップ koppu      Noun, Katakana                glass (drinking vessel);
+                                                    tumbler​
+295 これ   kore       Pronoun                       this
+
+           kotaeru
+296 答える            Verb, Ichidan verb,           to answer
+           こたえる   Intransitive verb
+
+           kotoba
+297 言葉              Noun                          word; words
+           ことば
+
+           kotoshi
+298 今年              Noun                          this year
+           ことし
+
+           kouban
+299 交番              Noun                          police box
+           こうばん
+
+           koucha
+300 紅茶              Noun                          black tea
+           こうちゃ
+ #  ごい  Vocabulary               Type                       Meaning
+          kouen
+301 公園              Noun                           park
+          こうえん
+
+          kousaten
+302 交差              Noun                           intersection
+    点    こうさてん
+
+          kuchi
+303 口                Noun                           mouth, opening
+          くち
+
+          kudamono
+304 果物              Noun                           fruit
+          くだもの
+
+          kudasai
+305 下さ              Expression                     please
+    い    ください
+
+          kumori
+306 曇り              Noun                           cloudiness; cloudy weather
+          くもり
+
+          kumoru
+307 曇る              Verb, Godan verb, Intransitive  to become cloudy, to
+          くもる      verb                           become dim
+
+          kuni
+308 国                Noun                           country; state; region
+          くに
+
+          kurai
+309 暗い              Adjective, い-adjective        dark; gloomy; murky
+          くらい
+
+310 クラ  kurasu      Noun, Katakana                 class
+    ス
+          kuro
+311 黒                Noun                           black
+          くろ
+
+          kuroi
+312 黒い              い-adjective                   black
+          くろい
+
+          kuru
+313 来る              Verb, Intransitive verb        to come
+          くる
+
+          kuruma
+314 車                Noun                           car; automobile; vehicle
+          くるま
+
+          kusuri
+315 薬                Noun                           medicine
+          くすり
+
+          kutsu
+316 靴                Noun                           shoes
+          くつ
+
+          kutsushita
+317 靴下              Noun                           socks
+          くつした
+
+          kyonen
+318 去年              Noun                           last year
+          きょねん
+
+          kyou
+319 今日              Noun, Temporal noun            today; this day
+          きょう
+
+          kyoudai
+320 兄弟              Noun                           siblings; brothers and
+          きょうだい                                 sisters​; mate
+
+          kyoushitsu
+321 教室              Noun                           classroom
+          きょうしつ
+
+          kyuu
+322 九                Noun, Numeric                  nine; 9
+          きゅう
+
+323 マッ  macchi      Noun, Katakana                 match
+    チ
+          machi
+324 町                Noun                           town; block; neighborhood
+          まち
+
+          mado
+325 窓                Noun                           window
+          まど
+
+          mae
+326 前                Noun, Suffix                   previous; before; in
+          まえ                                       front; ago
+
+          magaru
+327 曲が              Verb, Godan verb, Intransitive  to turn, to bend
+    る    まがる      verb
+
+          maiasa
+328 毎朝              Noun                           every morning
+          まいあさ
+
+          maiban
+329 毎晩              Noun                           every night
+          まいばん
+
+
+          mainichi
+330 毎日              Noun                           every day
+          まいにち
+
+          maishuu
+331 毎週              Noun                           every week
+          まいしゅう
+
+          maitoshi /
+          mainen
+332 毎年              Noun                           every year; yearly;
+          まいとし /                                 annually
+          まいねん
+
+          maitsuki
+333 毎月              Noun                           every month; monthly
+          まいつき
+
+          man
+334 万                Noun, Numeric                  10,000; ten thousand
+          まん
+
+          mannenhitsu
+    万年
+335 筆    まんねんひ  Noun                           fountain pen
+          つ
+
+          marui
+336 丸い              Adjective, い-adjective        round,circular
+          まるい
+
+          massugu
+337 真っ              Noun, Adjective, な-adjective,  straight ahead,direct
+    直ぐ  まっすぐ    Adverb
+
+          matsu
+338 待つ              Verb, Godan verb, Intransitive  to wait​
+          まつ        verb, Transitive verb
+
+          mazui
+339 不味              Adjective, い-adjective        unpleasant
+    い    まずい
+
+          me
+340 目                Noun                           eye
+          め
+
+341 メー  meetoru     Noun, Katakana                 metre; meter
+    トル
+          megane
+342 眼鏡              Noun                           glasses
+          めがね
+
+          michi
+343 道                Noun                           road; street
+          みち
+
+          midori
+344 緑                Noun                           green
+          みどり
+
+          migaku
+345 磨く              Verb, Godan verb,Intransitive   to polish; to shine; to
+          みがく      verb                           brush (e.g. teeth)
+
+          migi
+346 右                Noun                           right; right hand side
+          みぎ
+
+          mijikai
+347 短い              Adjective, い-adjective        short
+          みじかい
+
+          mikka
+348 三日              Noun                           the third day of the month
+          みっか                                     / 3 days
+
+          mimi
+349 耳                Noun                           ear; hearing
+          みみ
+
+          minami
+350 南                Noun                           south
+          みなみ
+
+          minasan
+351 皆さ              Noun                           everyone
+    ん    みなさん
+
+352 みん  minna       Noun, Adverb                   all; everyone; everybody
+    な
+          miru
+353 見る              Verb, Ichidan verb, Transitive  to see; to look; to watch;
+          みる        verb                           to view; to observe
+
+          mise
+354 店                Noun                           store; shop;
+          みせ                                       establishment; restaurant
+
+          miseru
+355 見せ              Verb, Ichidan verb, Transitive  to show; to display
+    る    みせる      verb
+
+          mittsu
+356 三つ              Noun, Numeric                  three; 3
+          みっつ
+
+          mizu
+357 水                Noun                           water; fluid; liquid​
+          みず
+
+          mokuyoubi
+358 木曜              Noun                           Thursday
+    日    もくようび
+
+          mon
+359 門                Noun                           gate
+          もん
+
+          mondai
+360 問題              Noun                           problem; question (e.g. on
+          もんだい                                   a test)
+
+          mono
+361 物                Noun                           thing
+          もの
+
+          motsu
+362 持つ              Verb, Godan verb               to hold
+          もつ
+
+363 もっ  motto       Adverb                         more; longer; further
+    と
+          mouichido
+364 もう              Expression                     once more; again
+    一度  もういちど
+
+          muika
+365 六日              Noun                           sixth day of the month / 6
+          むいか                                     days
+
+          mukou
+366 向こ              Noun                           over there
+    う    むこう
+
+          mura
+367 村                Noun                           village
+          むら
+
+          muttsu
+368 六つ              Noun, Numeric                  six; 6
+          むっつ
+
+          muzukashii
+369 難し              Adjective, い-adjective        difficult
+    い    むずかしい
+
+          nagai
+370 長い              Adjective, い-adjective        long (distance)​; long
+          ながい                                     (time); lengthy.
+
+371 ナイ  naifu       Noun, Katakana                 knife
+    フ
+          naka
+372 中                Noun                           inside; in; within; center
+          なか
+
+          naku
+373 鳴く              Verb, Godan verb, Intransitive   animal noise. to chirp
+          なく        verb
+
+          nakusu
+374 無く              Verb, Godan verb, Transitive   to lose (something)
+    す    なくす      verb
+
+          namae
+375 名前              Noun                           name; full name; given
+          なまえ                                     name
+
+          nanatsu
+376 七つ              Noun, Numeric                  seven; 7
+          ななつ
+
+          nani
+377 何                Noun, Pronoun, Prefix          what
+          なに
+
+          nanoka
+378 七日              Noun                           seventh day of the month /
+          なのか                                     7 days
+
+          naraberu
+379 並べ              Verb, Ichidan verb, Transitive   to line up,to set up
+    る    ならべる    verb
+
+          narabu
+380 並ぶ              Verb, Godan verb, Intransitive   to line up,to stand in a
+          ならぶ      verb                           line
+
+          narau
+381 習う              Verb, Godan verb, Transitive   to be taught; to learn
+          ならう      verb                           (from a teacher)
+
+          natsu
+382 夏                Noun                           summer
+          なつ
+
+          natsuyasumi
+383 夏休              Noun                           summer vacation; summer
+    み    なつやすみ                                 holiday
+
+          naze
+384 何故              Adverb                         why; how
+          なぜ
+
+          neko
+385 猫                Noun                           cat
+          ねこ
+
+386 ネク  nekutai     Noun, Katakana                 tie; necktie
+    タイ
+          neru
+387 寝る              Verb, Ichidan verb,            to sleep; to go to bed; to
+          ねる        Intransitive verb              lie down
+
+          ni
+388 二                Noun, Numeric                  two; 2
+          に
+
+          nichiyoubi
+389 日曜              Noun                           Sunday
+    日    にちようび
+
+          nigiyaka
+390 賑や              Adjective, な-adjective        bustling,busy
+    か    にぎやか
+
+          nikki
+391 日記              Noun                           diary; journal
+          にっき
+
+          niku
+392 肉                Noun                           meat
+          にく
+
+          nimotsu
+393 荷物              Noun                           luggage; baggage
+          にもつ
+
+          nishi
+394 西                Noun                           west
+          にし
+
+          niwa
+395 庭                Noun                           garden
+          にわ
+
+          noboru
+396 登る              Verb, Godan verb, Intransitive   to climb
+          のぼる      verb
+
+          nomimono
+397 飲み              Noun                           drink; beverage
+    物    のみもの
+
+          nomu
+398 飲む              Verb, Godan verb, Transitive   to drink
+          のむ        verb
+
+399 ノー  nooto       Noun, Katakana                 notebook
+    ト
+          noru        Verb, Godan verb, Intransitive   to get on (train, plane,
+400 乗る              verb                           bus, ship, etc.)
+          のる
+ #   ごい  Vocabulary            Type                       Meaning
+           nugu
+401 脱ぐ               Verb, Godan verb,        to take off clothes
+           ぬぐ        Transitive verb
+
+           nurui
+402 温い               Adjective, い-adjective  luke warm
+           ぬるい
+
+403 ニュー nyuusu      Noun, Katakana           news
+    ス
+404 おばあ obaasan     Noun                     grandmother
+    さん
+           obasan
+405 伯母さ             Noun                     aunt; old lady
+    ん     おばさん
+
+           obentou
+406 お弁当             Noun                     lunch box; Japanese box lunch
+           おべんとう
+
+           oboeru
+407 覚える             Verb, Ichidan verb,      to remember
+           おぼえる    Transitive verb
+
+           ocha
+408 お茶               Noun                     tea
+           おちゃ
+
+           ofuro
+409 お風呂             Noun                     bath
+           おふろ
+
+           oishii
+410 美味し             い-adjective             delicious
+    い     おいしい
+
+           ojisan
+411 伯父さ             Noun                     uncle; old man; mister
+    ん     おじさん
+
+           okaasan
+412 お母さ             Noun                     mother; mom; mum; ma
+    ん     おかあさん
+
+           okane
+413 お金               Noun                     money
+           おかね
+
+           okashi
+414 お菓子             Noun                     confections; sweets; candy
+           おかし
+
+           okiru
+415 起きる             Verb, Ichidan verb,      to get up; to wake up
+           おきる      Intransitive verb
+
+           oku
+416 置く               Verb, Godan verb,        to put; to place​
+           おく        Transitive verb
+
+           okusan
+417 奥さん             Noun                     wife; your wife; his wife
+           おくさん
+
+           omawari san
+    お巡り                                      police officer (friendly term
+418 さん   おまわりさ  Noun                     for policeman)
+           ん
+
+           omoi
+419 重い               い-adjective             heavy
+           おもい
+
+
+           omoshiroi
+420 面白い             Adjective, い-adjective   interesting
+           おもしろい
+
+           onaji
+421 同じ               Noun, Adverb             same
+           おなじ
+
+           onaka
+422 お腹               Noun                     stomach
+           おなか
+
+           oneesan
+423 お姉さ             Noun                     elder sister; young lady; miss;
+    ん     おねえさん                           ma'am
+
+           ongaku
+424 音楽               Noun                     music
+           おんがく
+
+           oniisan
+425 お兄さ             Noun                     older brother; elder brother;
+    ん     おにいさん                           young man; buddy
+
+           onna
+426 女                 Noun, Prefix             woman; female sex
+           おんな
+
+           onnanoko
+427 女の子             Noun, Expression         girl; daughter; young women
+           おんなのこ
+
+           ooi
+428 多い               Adjective, い-adjective   many; numerous; a lot; large
+           おおい                               quantity; frequent
+
+           ookii
+429 大きい             Adjective, い-adjective   big; large; great; important
+           おおきい
+
+           ookina
+430 大きな             Pre-noun adjectival      big; large; great​
+           おおきな
+
+           oozei
+431 大勢               Noun                     crowd of people; great number
+           おおぜい                             of people
+
+           oriru
+432 降りる             Verb, Ichidan verb,      to get off
+           おりる      Intransitive verb
+
+           osake
+433 お酒               Noun                     alcohol
+           おさけ
+
+           osara
+434 お皿               Noun                     plate, dish
+           おさら
+
+           oshieru
+435 教える             Verb, Ichidan verb,      to teach
+           おしえる    Transitive verb
+
+           osoi
+436 遅い               Adjective, い-adjective   slow; time-consuming; late
+           おそい
+
+           osu
+437 押す               Verb, Godan verb,        to push; to press​
+           おす        Transitive verb
+
+           otearai
+438 お手洗             Noun                     toilet; restroom; lavatory;
+    い     おてあらい                           bathroom
+
+           otoko
+439 男                 Noun                     man; male
+           おとこ
+
+           otokonoko
+440 男の子             Noun, Expression         boy; male child; baby boy
+           おとこのこ
+
+           otona
+441 大人               Noun                     adult
+           おとな
+
+           ototoi
+442 一昨日             Noun                     day before yesterday
+           おととい
+
+           ototoshi
+443 一昨年             Noun                     year before last
+           おととし
+
+           otousan
+444 お父さ             Noun                     father; dad; papa; pa; pop;
+    ん     おとうさん                           daddy
+
+           otouto
+445 弟                 Noun                     younger brother
+           おとうと
+
+           owaru
+446 終わる             Verb, Godan verb,        to finish; to end
+           おわる      Intransitive verb
+
+           oyogu
+447 泳ぐ               Verb, Godan verb,        to swim
+           およぐ      Intransitive verb
+
+448 パーテ paatii      Noun, Katakana           party
+    ィー
+449 パン   pan         Noun, Katakana           bread
+
+450 ページ peeji       Noun, Katakana           page
+
+451 ペン   pen         Noun, Katakana           pen
+
+452 ペット petto       Noun, Katakana           pet
+
+453 ポケッ poketto     Noun                     pocket
+    ト
+454 ポスト posuto      Noun, Katakana           post
+
+455 プール puuru       Noun, Katakana           swimming pool
+
+           raigetsu
+456 来月               Noun                     next month
+           らいげつ
+
+           rainen
+457 来年               Noun                     next year
+           らいねん
+
+           raishuu
+458 来週               Noun                     next week
+           らいしゅう
+
+459 ラジオ rajiio      Noun, Katakana           radio
+
+           rei
+460 零                 Noun                     zero
+           れい
+
+           reizouko
+461 冷蔵庫             Noun                     refrigerator
+           れいぞうこ
+
+462 レコー rekoodo     Noun, Katakana           record
+    ド
+           renshuu
+463 練習               Noun, Verb, Suru verb    practice; practicing
+           れんしゅう
+
+464 レスト resutoran   Noun, Katakana           restaurant
+    ラン
+           rippa
+465 立派               Adjective, な-adjective   splendid
+           りっぱ
+
+           roku
+466 六                 Noun, Numeric            six; 6
+           ろく
+
+           rouka
+467 廊下               Noun                     corridor; hallway; passageway
+           ろうか
+
+           ryokou
+468 旅行               Noun, Verb, Suru verb    travel; trip; journey;
+           りょこう                             excursion; tour
+
+           ryouri
+469 料理               Noun, Suru verb          cuisine
+           りょうり
+
+           ryoushin
+470 両親               Noun                     parents; both parents
+           りょうしん
+
+           ryuugakusei
+                                                overseas student; exchange
+471 留学生 りゅうがく  Noun                     student
+           せい
+
+472 さあ   saa         Conjunction              well…
+
+           saifu
+473 財布               Noun                     purse; wallet
+           さいふ
+
+           sakana
+474 魚                 Noun                     fish
+           さかな
+
+           saki
+475 先                 Noun, Prefix, Suffix     previous; prior; first; earlier
+           さき
+
+           saku
+476 咲く               Verb, Godan verb,        to bloom
+           さく        Intransitive verb
+
+           sakubun
+477 作文               Noun                     writing; composition
+           さくぶん
+
+           samui
+478 寒い               Adjective, い-adjective  cold
+           さむい
+
+           san
+479 三                 Noun, Numeric            three; 3
+           さん
+
+           sanpo
+480 散歩               Noun, Verb, Suru verb    walk; stroll
+           さんぽ
+
+           sarainen
+481 再来年             Noun                     year after next
+           さらいねん
+
+           sasu
+482 差す               Verb, Godan verb,        to stretch out hands, to raise
+           さす        Transitive verb          an umbrella
+
+           satou
+483 砂糖               Noun                     sugar
+           さとう
+
+           se
+484 背                 Noun                     height; stature; back; spine
+           せ
+
+           sebiro
+485 背広               Noun                     business suit
+           せびろ
+
+486 セータ seetaa      Noun, Katakana           sweater; jumper
+    ー
+           seito
+487 生徒               Noun                     pupil; student
+           せいと
+
+           sekken
+488 石鹼               Noun                     soap
+           せっけん
+
+           semai
+489 狭い               い-adjective             narrow
+           せまい
+
+           sen
+490 千                 Noun, Numeric            1,000; thousand
+           せん
+
+           sengetsu
+491 先月               Noun                     last month
+           せんげつ
+
+           sensei
+492 先生               Noun, Suffix             teacher; instructor; master
+           せんせい
+
+           senshuu
+493 先週               Noun                     last week
+           せんしゅう
+
+           sentaku
+494 洗濯               Noun, Suru verb          washing; laundry
+           せんたく
+
+           shashin
+495 写真               Noun                     photograph; photo
+           しゃしん
+
+496 シャツ shatsu      Noun, Katakana           shirt
+
+497 シャワ shawaa      Noun, Katakana           shower
+    ー
+           shi
+498 四                 Noun, Numeric            four; 4
+           し
+
+           shichi
+499 七                 Noun, Numeric            seven; 7
+           しち
+
+           shigoto
+500 仕事               Noun, Verb, Suru verb    work; job; business
+           しごと
+ #   ごい   Vocabulary          Type                       Meaning
+            shimaru
+501 閉まる             Verb, Godan verb,      to close, to be closed
+            しまる     Intransitive verb
+
+            shimeru
+502 閉める             Verb, Ichidan verb,    to close; to shut
+            しめる     Transitive verb
+
+            shimeru
+503 締める             Verb, Ichidan verb,    to tie; to fasten; to tighten​
+            しめる     Transitive verb
+
+            shinbun
+504 新聞               Noun                   newspaper
+            しんぶん
+
+            shinu
+505 死ぬ               Verb, Godan verb,      to die
+            しぬ       Intransitive verb
+
+            shio
+506 塩                 Noun                   salt
+            しお
+
+            shiro
+507 白                 Noun                   white; innocence; innocent person
+            しろ
+
+            shiroi
+508 白い               Adjective, い          white
+            しろい     -adjective
+
+            shiru
+509 知る               Verb, Godan verb,      to know
+            しる       Transitive verb
+
+
+            shita
+510 下                 Noun                   below; down; under; bottom
+            した
+
+            shitsumon
+511 質問               Noun, Verb, Suru verb  question; inquiry
+            しつもん
+
+            shizuka
+512 静か               Adjective, な          quiet
+            しずか     -adjective
+
+            shokudou
+513 食堂               Noun                   cafeteria; dining room
+            しょくどう
+
+            shouyu
+514 醬油               Noun                   soy sauce
+            しょうゆ
+
+            shukudai
+515 宿題               Noun                   homework; assignment; pending
+            しゅくだい                        issue
+
+516 そば    soba       Noun                   near; beside
+
+517 そっち  socchi     Pronoun                that way; ​over there
+
+            sochira                           that way (distant from speaker,
+518 そちら             Pronoun                close to listener); you; your
+                                              family
+519 そこ    soko       Pronoun                that place​; there
+
+520 その    sono       Pre-noun adjectival    that
+
+            sora
+521 空                 Noun                   sky; the air
+            そら
+
+522 それ    sore       Pronoun                that
+
+523 それで  sore dewa  Expression             in that situation
+    は
+            soto
+524 外                 Noun                   outside; exterior;
+            そと
+
+            souji
+525 掃除               Noun, Suru verb        to clean, to sweep
+            そうじ
+
+            sugu ni
+526 直ぐに             Adverb                 immediately; right away;
+            すぐに                            instantly​
+
+            suiyoubi
+527 水曜日             Noun                   Wednesday
+            すいようび
+
+528 スカー  sukaato    Noun, Katakana         skirt
+    ト
+            suki
+529 好き               Noun, Adjective, な    like
+            すき       -adjective
+
+            sukoshi
+530 少し               Noun, Adverb           a little (bit); small quantity;
+            すこし                            few; short distance
+
+            sukunai
+531 少ない             い-adjective           few; a little; scarce;
+            すくない                          insufficient; seldom
+
+            sumu
+532 住む               Verb, Godan verb,      to live in; to reside; to
+            すむ       Intransitive verb      inhabit; to dwell; to abide
+
+533 スポー  supootsu   Noun, Katakana         sport; sports
+    ツ
+534 スプー  supuun     Noun, Katakana         spoon
+    ン
+535 スリッ  surippa    Noun, Katakana         slipper; slippers
+    パ
+536 ストー  sutoobu    Noun, Katakana         heater; stove
+    ブ
+            suu
+537 吸う               Verb, Godan verb,      to smoke, to suck
+            すう       Transitive verb
+
+            suwaru
+538 座る               Verb, Godan verb,      to sit
+            すわる     Intransitive verb
+
+            suzushii
+539 涼しい             Adjective, い          refreshing, cool
+            すずしい   -adjective
+
+540 たばこ  tabako     Noun                   tobacco; cigarette
+
+            tabemono
+541 食べ物             Noun                   food
+            たべもの
+
+            taberu
+542 食べる             Verb, Ichidan verb,    to eat
+            たべる     Intransitive verb
+
+            tabun
+543 多分               Adjective, な          perhaps; probably
+            たぶん     -adjective, Adverb
+
+            taihen
+544 大変               Noun, Adjective, な    very; greatly; terribly; serious;
+            たいへん   -adjective, Adverb     difficult
+
+            taisetsu
+545 大切               Noun, Adjective, な    important; necessary;
+            たいせつ   -adjective             indispensable; beloved
+
+            taishikan
+546 大使館             Noun                   embassy
+            たいしかん
+
+            takai
+547 高い               Adjective, い          high; tall; expensive; above
+            たかい     -adjective             average
+
+            takusan    Noun, Adverbial Noun,
+548 沢山               Adjective, な          many
+            たくさん   -adjective
+
+549 タクシ  takushii   Noun, Katakana         taxi
+    ー
+            tamago
+550 卵                 Noun                   eggs; egg
+            たまご
+
+            tanjoubi
+
+551 誕生日  たんじょう Noun                   birthday
+            び
+
+            tanomu
+552 頼む               Verb, Godan verb,      to ask
+            たのむ     Transitive verb
+
+            tanoshii
+553 楽しい             Adjective, い          enjoyable; fun
+            たのしい   -adjective
+
+            tate
+554 縦                 Noun                   length,height
+            たて
+
+            tatemono
+555 建物               Noun                   building
+            たてもの
+
+            tatsu
+556 立つ               Verb, Godan verb,      to stand; to stand up​
+            たつ       Intransitive verb
+
+            te
+557 手                 Noun                   hand; arm
+            て
+
+558 テーブ  teeburu    Noun, Katakana         table
+    ル
+559 テープ  teepu      Noun, Katakana         tape
+
+    テープ  teepu
+560 レコー  rekoodaa   Noun, Katakana         tape recorder
+    ダー
+            tegami
+561 手紙               Noun                   Letter (message)​
+            てがみ
+
+            tenki
+562 天気               Noun                   weather; the elements
+            てんき
+
+563 テレビ  terebi     Noun, Katakana         television; TV​
+
+564 テスト  tesuto     Noun, Suru verb,       examination; quiz; test
+                       Katakana
+            to
+565 戸                 Noun                   Japanese style door
+            と
+
+            tobu
+566 飛ぶ               Verb, Godan verb,      to fly; to hop
+            とぶ       Intransitive verb
+
+567 トイレ  toire      Noun, Katakana         toilet
+
+            tokei
+568 時計               Noun                   watch; clock; timepiece
+            とけい
+
+            toki
+569 時                 Noun                   time; moment; occasion; chance
+            とき
+
+            tokidoki
+570 時々               Noun, Adverb           sometimes; at times
+            ときどき
+
+            tokoro
+571 所                 Noun, Suffix           place
+            ところ
+
+            tomaru
+572 止まる             Verb, Godan verb,      to stop; to come to a halt
+            とまる     Intransitive verb
+
+            tomodachi
+573 友達               Noun                   friend; companion
+            ともだち
+
+            tonari
+574 隣                 Noun                   next door to
+            となり
+
+            tooi
+575 遠い               Adjective, い          far
+            とおい     -adjective
+
+            tooka
+576 十日               Noun                   tenth day of the month / 10 days
+            とおか
+
+            tori
+577 鳥                 Noun                   bird
+            とり
+
+            toriniku
+578 鶏肉               Noun                   chicken meat
+            とりにく
+
+            toru
+579 取る               Verb, Godan verb,      to take; to pick up; to harvest;
+            とる       Transitive verb        to earn; to win; to choose
+
+            toru
+580 撮る               Verb, Godan verb,      to take a photo or record a film
+            とる       Transitive verb
+
+            toshi
+581 年                 Noun                   year; age
+            とし
+
+            toshokan
+582 図書館             Noun                   library
+            としょかん
+
+            tsugi
+583 次                 Noun                   next
+            つぎ
+
+            tsuitachi
+584 一日               Noun                   first day of the month
+            ついたち
+
+            tsukareru
+585 疲れる             Verb, Ichidan verb,    to get tired
+            つかれる   Intransitive verb
+
+            tsukau
+586 使う               Verb, Godan verb,      to use
+            つかう     Transitive verb
+
+587 つける  tsukeru    Verb, Ichidan verb,    to turn on
+                       Transitive verb
+            tsukeru
+588 付ける             Verb, Ichidan verb,    to attach; affix; add; apply
+            つける     Transitive verb
+
+            tsuku
+589 着く               Verb, Godan verb,      to arrive at
+            つく       Intransitive verb
+
+            tsukue
+590 机                 Noun                   desk
+            つくえ
+
+            tsukuru
+591 作る               Verb, Godan verb,      to make
+            つくる     Transitive verb
+
+            tsumaranai
+592 詰まら             Adjective, い          boring
+    ない    つまらない -adjective
+
+            tsumetai
+593 冷たい             い-adjective           cold to the touch
+            つめたい
+
+            tsutomeru
+594 勤める             Verb, Ichidan verb,    to work for someone
+            つとめる   Transitive verb
+
+            tsuyoi
+595 強い               Adjective, い          powerful
+            つよい     -adjective
+
+            ue
+596 上                 Noun, Suffix           above; up; over; top; surface
+            うえ
+
+            umareru
+597 生まれ             Verb, Ichidan verb,    to be born
+    る      うまれる   Intransitive verb
+
+            umi
+598 海                 Noun                   sea
+            うみ
+
+            uru
+599 売る               Verb, Godan verb,      to sell
+            うる       Transitive verb
+
+            urusai
+600 煩い               い-adjective           noisy, annoying
+            うるさい
